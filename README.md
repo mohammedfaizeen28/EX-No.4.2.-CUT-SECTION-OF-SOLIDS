@@ -1,5 +1,5 @@
 # EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
+## DATE: 29/11/2026
 
 ## AIM: 
 To create the solid model from given drawing and section the solid model
@@ -12,37 +12,25 @@ To create the solid model from given drawing and section the solid model
 
 ## PROCEDURE:
 1.	Open new file and then select sketch icon.
+
 2.	Select the plane for sketching. 
+
 3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+<img width="843" height="678" alt="image" src="https://github.com/user-attachments/assets/db711f87-7a0a-4f0a-80bf-49c79f837d8c" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+4. After creating the 2D sketch, Use the Revolve tool to turn the sketch to 3D.
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
-
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
-
-7.Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
-
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
+5. finish the sketch and create drawing
 
 ## INPUT:
 
 ![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
 
 ## OUTPUT:
+<img width="742" height="743" alt="image" src="https://github.com/user-attachments/assets/f28805c4-a3f3-44a2-af57-5f4b153f05e5" />
 
+<img width="1163" height="820" alt="image" src="https://github.com/user-attachments/assets/4b08cdd5-efbb-4697-8466-18e793c30d2c" />
 
 ## RESULT:
 Thus, the cut section for solid model is created.
